@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ingeniería Civil & Construcción</title>
+  <style>
+    :root {
+      --orange: #f97316;
+      --dark: #111827;
+      --gray: #374151;
+      --light: #f9fafb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+      background-color: var(--light);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--dark), var(--gray));
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    header span {
+      color: var(--orange);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-left: 5px solid var(--orange);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: var(--gray);
+    }
+
+    .about {
+      background-color: var(--dark);
+      color: white;
+    }
+
+    .about h2 span {
+      color: var(--orange);
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: var(--orange);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: var(--dark);
+      color: #9ca3af;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rodrigo Fernández Riquelme</h1>
+    <p><span>Ingeniería Civil & Construcción</span></p>
+    <p>Atención personalizada, experiencia técnica y compromiso con cada proyecto</p>
+    <p>Servicios profesionales en la Región de Magallanes · Punta Arenas</p>
+  </header>
+
+  <section>
+    <h2>Servicios</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Mejoramiento de Terreno</h3>
+        <p>Preparación y estabilización de terrenos para obras civiles y edificaciones seguras.</p>
+      </div>
+      <div class="card">
+        <h3>Construcción de Losas</h3>
+        <p>Ejecución de losas de hormigón con criterios técnicos, calidad y durabilidad.</p>
+      </div>
+      <div class="card">
+        <h3>Edificaciones y Remodelaciones</h3>
+        <p>Construcción y remodelación de viviendas y estructuras, desde la planificación a la ejecución.</p>
+      </div>
+      <div class="card">
+        <h3>Elaboración de Planos</h3>
+        <p>Planos técnicos y constructivos conforme a normativa vigente.</p>
+      </div>
+      <div class="card">
+        <h3>Asesorías AutoCAD</h3>
+        <p>Apoyo técnico y desarrollo de proyectos en AutoCAD.</p>
+      </div>
+      <div class="card">
+        <h3>AutoCAD Civil 3D</h3>
+        <p>Modelación, perfiles, movimientos de tierra y proyectos viales en Civil 3D.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>Sobre <span>Nosotros</span></h2>
+    <p>
+      Soy ingeniero civil con enfoque en soluciones constructivas eficientes y seguras.
+      Trabajo con compromiso, responsabilidad y alto estándar técnico, acompañando al cliente
+      en cada etapa del proyecto.
+    </p>
+  </section>
+
+  <section>
+    <h2>¿Por qué elegirnos?</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Experiencia Técnica</h3>
+        <p>Conocimiento profesional aplicado a obras reales y proyectos eficientes.</p>
+      </div>
+      <div class="card">
+        <h3>Atención Personalizada</h3>
+        <p>Trato directo, comunicación clara y soluciones a medida.</p>
+      </div>
+      <div class="card">
+        <h3>Compromiso y Calidad</h3>
+        <p>Cumplimiento de plazos, normativa vigente y altos estándares constructivos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Contacto</h2>
+    <p>¿Tienes un proyecto en mente? Conversemos.</p>
+    <a href="mailto:rfernandezsic@gmail.com">rfernandezsic@gmail.com</a><br/><br/>
+    <a href="https://wa.me/56941871466" target="_blank">WhatsApp +56 9 4187 1466</a>
+  </section>
+
+  <footer>
+    © 2026 Ingeniería Civil & Construcción · Todos los derechos reservados
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/56941871466" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#25d366; color:white; padding:15px 20px; border-radius:50px; font-weight:bold; text-decoration:none; box-shadow:0 10px 20px rgba(0,0,0,0.3); z-index:1000;">WhatsApp</a>
+
+</body>
+</html>
